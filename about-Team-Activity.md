@@ -18,13 +18,13 @@
 
 - Pytorch : 권민정
 
-- linux : 김호민
+    - linux : 김호민
 
-- react : 박정호
+    - react : 박정호
 
-- tensorflow : 이선우  
+    - tensorflow : 이선우  
 
-- vscode : 양희민 
+    - vscode : 양희민 
 
 <br>
 
