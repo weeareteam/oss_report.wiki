@@ -16,10 +16,24 @@
 
 - 대표적인 모듈 소개 
 
-- oss 종류 : Pytorch, linux, react, tensorflow, vscode
+- Pytorch : 권민정
+
+- linux : 김호민
+
+- react : 박정호
+
+- tensorflow : 이선우  
+
+- vscode : 양희민 
 
 <br>
 
 > **oss 저작권에 대한 md 작성(oss copyright 폴더에 위치)**
 
-- 무료 라이선스 : Apache, Tomcat, Jboss, MLP, BSD license 
+- Apache : 권민정
+
+- Tomcat : 이선우
+
+- Jboss : 김호민
+
+- MLP, BSD license : 양희민 
