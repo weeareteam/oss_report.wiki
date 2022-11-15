@@ -36,4 +36,6 @@
 
 - Jboss : 김호민
 
-- MLP, BSD license : 양희민 
+- MLP : 양희민 
+
+- BSD license : 박정호
