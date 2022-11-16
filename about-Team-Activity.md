@@ -16,7 +16,7 @@
 
 - 대표적인 모듈 소개 
 
-- Pytorch : 권민정
+    - Pytorch : 권민정
 
     - linux : 김호민
 
