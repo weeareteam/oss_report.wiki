@@ -36,9 +36,9 @@
 
 - Jboss : 김호민
 
-- MLP : 양희민 
+- Mozila : 양희민 
 
-- BSD license : 박정호
+- Eclipse : 박정호
 <br>
 
 > **4. 깃허브의 다양한 기능 사용 및 소감 작성**
