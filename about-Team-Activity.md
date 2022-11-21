@@ -41,6 +41,6 @@
 - Eclipse : 박정호
 <br>
 
-> **4. 깃허브의 다양한 기능 사용 및 소감 작성**
+> **4. 깃허브의 다양한 기능 사용 및 소감 작성(oss function 폴더에 위치)**
 
 - issue, wiki, milestone 
